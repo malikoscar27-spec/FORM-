@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form Basics - Full Chapter Concepts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form action="" method="post">
+
+        <fieldset>
+            <legend>Day 1: Student Registration & Core Elements</legend>
+            
+            <p>
+                <label for="firstname">First Name:</label><br>
+                <input type="text" name="firstname" id="firstname" placeholder="Enter First Name">
+            </p>
+            
+            <p>
+                <label for="middlename">Middle Name:</label><br>
+                <input type="text" name="middlename" id="middlename">
+            </p>
+            
+            <p>
+                <label for="lastname">Last Name:</label><br>
+                <input type="text" name="lastname" id="lastname">
+            </p>
+            
+            <p>
+                <label for="email">Email Address:</label><br>
+                <input type="email" name="email" id="email" placeholder="name@example.com">
+            </p>
+            
+            <p>
+                <label for="password">Password (5-8 characters):</label><br>
+                <input type="password" name="password" id="password" maxlength="8" minlength="5" required>
+            </p>
+            
+            <p>
+                <label for="mobile">Mobile Number:</label><br>
+                <input type="tel" name="mobile" id="mobile" maxlength="17" minlength="9" required>
+            </p>
+            
+            <p>
+                <label>Choose Your Gender:</label><br>
+                <input type="radio" name="gender" id="male" value="male" checked>
+                <label for="male">Male</label>
+                
+                <input type="radio" name="gender" id="female" value="female">
+                <label for="female">Female</label>
+                
+
+            </p>
+            
+            <p>
+                <label>Choose your Favorite Courses:</label><br>
+                <input type="checkbox" name="course_html" id="html" value="html"> 
+                <label for="html">HTML</label><br>
+                
+                <input type="checkbox" name="course_python" id="python" value="python">
+                <label for="python">Python</label>
+                <br>
+                <input type="checkbox" name="course_math" id="math" value="math">
+                <label for="math">Math</label>
+            </p>
+            
+            <p>
+                <input type="hidden" name="form_version" id="form_version" value="v1.0">
+            </p>
+
+            <p>
+                <input type="submit" name="submit" value="Register"> &nbsp;&nbsp;
+                <input type="reset" name="reset" value="Clear Form Controls">
+            </p>
+        </fieldset>
+
+
+        <fieldset>
+            <legend>Day 2: Menus, Textareas &amp; Advanced HTML5 Controls</legend>
+            
+            <p>
+                <label for="district">Choose district (Hold Ctrl to select multiple):</label><br>
+                <select name="district" id="district" size="4" multiple>
+                    <option value="Select">Select district</option>
+                    <option value="Hodan">Hodan</option>
+                    <option value="Balcad" selected>Balcad</option>
+                    <option value="Deynile">Deynile</option>
+                </select>
+            </p>
+            
+            <p>
+                <label for="Comments">Leave your thoughts:</label><br>
+                <textarea name="Comments" id="Comments" rows="6" cols="16" placeholder="Faallo inoo reeeb" maxlength="10"></textarea>
+            </p>
+            
+            <p>
+                <label for="url">Enter Valid URL:</label><br>
+                <input type="url" name="url" id="url" placeholder="Enter a Valid URL" required maxlength="20">
+            </p>
+            
+            <p>
+                <label for="Country">Select your Country:</label><br>
+                <input type="text" name="Country" id="Country" list="countries">
+                <datalist id="countries">
+                    <option value="Somalia">Somalia</option>
+                    <option value="Jabuti">Jabuti</option>
+                    <option value="Iraq">Iraq</option>
+                    <option value="Libia">Libia</option>
+                </datalist>
+            </p>
+            
+            <p>
+                <label for="search">Search anything:</label><br>
+                <input type="search" name="search" id="search" maxlength="15" placeholder="Enter Keywords etc">
+            </p>
+            
+            <p>
+                <label for="rate_slider">Choose a number B/W 1 to 10 (Slider Layout):</label><br>
+                Low <input type="range" name="rate_slider" id="rate_slider" min="1" max="10" step="1"> High
+            </p>
+            
+            <p>
+                <label for="rate_number">Choose a number B/W 1 to 10 (Spinner Layout):</label><br>
+                Low <input type="number" name="rate_number" id="rate_number" min="1" max="10"> High
+            </p>
+            
+            <p>
+                <label for="dob">Choose your DOB:</label> <br>
+                <input type="date" name="dob" id="dob">
+            </p>
+            
+            <p>
+                <label for="color">Choose your Favorite Color:</label><br>
+                <input type="color" name="color" id="color" value="#0000ff">
+            </p>
+        </fieldset>
+
+    </form>  
+</body>
+</html>
